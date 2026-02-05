@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Hoodie Collection - Velvet Vogue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Premium Hoodie Collection</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Back to Categories</a>
+    </nav>
+</header>
+
+<section class="products">
+    <div class="card">
+        <img src="hood1.jpg" alt="Urban Essentials">
+        <h2>Urban Core Hoodie</h2>
+        <p>Rs. 3,000</p>
+        <label>Color</label>
+        <select class="option">
+            <option>Select Color</option>
+            <option>Oversized Grey</option>
+            <option>Charcoal</option>
+            <option>Matte Black</option>
+        </select>
+
+        <label>Size</label>
+        <select class="option">
+            <option>Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+        </select>
+        <button class="add-btn" onclick="addToCart('Urban Core Hoodie', 3000, 'hood1.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="hood2.jpg" alt="Midnight Fleece">
+        <h2>Midnight Fleece</h2>
+        <p>Rs. 4,000</p>
+        <label>Color</label>
+        <select class="option">
+            <option>Select Color</option>
+            <option>Navy Blue</option>
+            <option>Forest Green</option>
+            <option>Burgundy</option>
+        </select>
+
+        <label>Size</label>
+        <select class="option">
+            <option>Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+        </select>
+        <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="hood3.jpg" alt="Zenith Luxe">
+        <h2>Zenith Luxe Hoodie</h2>
+        <p>Rs. 5,000</p>
+        <label>Color</label>
+        <select class="option">
+            <option>Select Color</option>
+            <option>Sand Beige</option>
+            <option>Cream White</option>
+            <option>Mustard</option>
+        </select>
+
+        <label>Size</label>
+        <select class="option">
+            <option>Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+        </select>
+        <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+	<div class="card">
+        <img src="hood4.jpg" alt="Eclipse Oversize">
+        <h2>Eclipse Oversize</h2>
+        <p>Rs. 6,000</p>
+        <label>Color</label>
+        <select class="option">
+            <option>Select Color</option>
+            <option>Shadow Black</option>
+            <option>Deep Purple</option>
+            <option>Stone Wash</option>
+        </select>
+
+        <label>Size</label>
+        <select class="option">
+            <option>Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+            <option>XXL</option>
+        </select>
+        <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

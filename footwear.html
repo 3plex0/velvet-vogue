@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Footwear - Velvet Vogue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Premium Footwear</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Back to Categories</a>
+    </nav>
+</header>
+
+<section class="products">
+    <div class="card">
+        <img src="foot1.jpg" alt="Urban Street Sneakers">
+        <h2>Urban Street Sneakers</h2>
+        <p>Rs. 5,500</p>
+        <label>Color</label>
+        <select class="option">
+            <option>Select Color</option>
+            <option>Triple White</option>
+            <option>Core Black</option>
+            <option>Grey Slate</option>
+        </select>
+        <label>Size (UK)</label>
+        <select class="option">
+            <option>7</option><option>8</option><option>9</option><option>10</option><option>11</option>
+        </select>
+        <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="foot2.jpg" alt="Classic Chelsea Boots">
+        <h2>Classic Chelsea Boots</h2>
+        <p>Rs. 8,000</p>
+        <label>Material</label>
+        <select class="option">
+            <option>Suede Brown</option>
+            <option>Polished Black</option>
+        </select>
+        <label>Size (UK)</label>
+        <select class="option">
+            <option>7</option><option>8</option><option>9</option><option>10</option>
+        </select>
+        <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="foot3.jpg" alt="Velvet Stiletto">
+        <h2>Midnight Velvet Stiletto</h2>
+        <p>Rs. 12,500</p>
+        <label>Color</label>
+        <select class="option">
+            <option>Royal Red</option>
+            <option>Deep Emerald</option>
+            <option>Classic Black</option>
+        </select>
+        <label>Size (EU)</label>
+        <select class="option">
+            <option>36</option><option>37</option><option>38</option><option>39</option><option>40</option>
+        </select>
+        <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="foot4.jpg" alt="Handcrafted Brogues">
+        <h2>Handcrafted Luxe Brogues</h2>
+        <p>Rs. 18,000</p>
+        <label>Leather Type</label>
+        <select class="option">
+            <option>Italian Calfskin</option>
+            <option>Patent Leather</option>
+        </select>
+        <label>Size (UK)</label>
+        <select class="option">
+            <option>8</option><option>9</option><option>10</option><option>11</option>
+        </select>
+        <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

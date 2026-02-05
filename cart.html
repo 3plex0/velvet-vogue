@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Cart - Velvet Vogue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Shopping Cart</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+    </nav>
+</header>
+
+<section class="cart-content" style="padding: 50px; text-align: center;">
+    <h1>Your Selections</h1>
+    
+    <div id="cart-list" style="max-width: 500px; margin: 0 auto; text-align: left;"></div>
+
+    <hr style="width: 50%; margin: 30px auto;">
+
+    <div class="total-section">
+        <h3>Total Items: <span id="display-count">0</span></h3>
+        <h2>Total Cost: Rs. <span id="display-total">0</span></h2>
+        
+        <div style="margin-top: 20px;">
+            <button class="cart-btn" onclick="clearCart()" style="background:#444; color:white; padding:10px 20px; border:none; cursor:pointer; margin-right: 10px;">Empty Cart</button>
+            <button class="cart-btn" onclick="window.location.href='checkout.html'" style="background:#000; color:white; padding:10px 20px; border:none; cursor:pointer;">Proceed to Checkout</button>
+        </div>
+    </div>
+</section>
+
+<script>
+    function displayCart() {
+        const cart = JSON.parse(localStorage.getItem('cartItems')) || [];
+        const cartList = document.getElementById("cart-list");
+        const totalDisplay = document.getElementById("display-total");
+        const countDisplay = document.getElementById("display-count");
+        
+        cartList.innerHTML = ""; 
+        let total = 0;
+
+        if (cart.length === 0) {
+            cartList.innerHTML = "<p style='text-align:center;'>Your cart is currently empty.</p>";
+        } else {
+            cart.forEach((item, index) => {
+                total += item.price;
+                cartList.innerHTML += `
+                    <div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px dashed #ccc;">
+                        <span><strong>${item.name}</strong></span>
+                        <span>Rs. ${item.price.toLocaleString()}</span>
+                        <button onclick="removeItem(${index})" style="color: red; border: none; background: none; cursor: pointer; font-size: 12px;">[Remove]</button>
+                    </div>
+                `;
+            });
+        }
+        
+        countDisplay.innerText = cart.length;
+        totalDisplay.innerText = total.toLocaleString();
+    }
+
+    function removeItem(index) {
+        let cart = JSON.parse(localStorage.getItem('cartItems')) || [];
+        cart.splice(index, 1);
+        localStorage.setItem('cartItems', JSON.stringify(cart));
+        localStorage.setItem('cartCount', cart.length);
+        displayCart();
+    }
+
+    function clearCart() {
+        localStorage.removeItem('cartItems');
+        localStorage.removeItem('cartCount');
+        displayCart();
+    }
+
+    // Initialize the page
+    displayCart();
+</script>
+
+</body>
+</html>
